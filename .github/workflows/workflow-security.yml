@@ -13,6 +13,6 @@ permissions:
 jobs:
   workflow-security:
     name: GitHub Actions static analysis
-    uses: rozkalnsandris/ops-workflows/.github/workflows/workflow-security.yml@b847591f64f54a7219eb27facf51d4b599070ffb
+    uses: rozkalnsandris/ops-workflows/.github/workflows/workflow-security.yml@214a8d20334a2072e4d413921fd0d2add5017ebd
     permissions:
       contents: read
